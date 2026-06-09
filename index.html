@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Previsão do Tempo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <div class="logo"><h1>🌤️ Previsão do Tempo</h1></div>
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Cidade, ex: Londres">
+            <button id="searchBtn">Buscar</button>
+        </div>
+        <button id="currentLocationBtn" class="location-btn">📍 Minha Localização</button>
+    </div>
+
+    <div id="currentWeather" class="current-weather">
+        <div class="loading">Carregando previsão atual...</div>
+    </div>
+
+    <div class="forecast-section">
+        <div class="section-title">📅 Previsão para 7 dias</div>
+        <div id="weekForecast" class="week-grid">
+            <div class="loading">Carregando previsão semanal...</div>
+        </div>
+    </div>
+    <footer>🌍 Dados: Open-Meteo • Previsão em tempo real</footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
